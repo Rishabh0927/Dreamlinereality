@@ -1,0 +1,2652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Dream Line Realty – Flats, Plots, Shops & Rentals</title>
+  <meta name="description" content="Dream Line Realty – Trusted property portal for flats, plots, shops, villas, commercial spaces, and rentals across Mumbai, Thane, Palghar & Navi Mumbai.">
+  <meta property="og:title" content="Dream Line Realty – Flats, Plots, Shops & Rentals">
+  <meta property="og:description" content="Explore verified flats, plots, shops & rentals in Mumbai & Thane. Calculate EMI, Stamp Duty & book site visits directly on WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <style>
+    /* Theme & Color Tokens */
+    :root {
+      --bg: #f7f5f0;
+      --card: #ffffff;
+      --ink: #14213d;
+      --mut: #5b6475;
+      --gold: #c8962e;
+      --line: #e3dfd5;
+      --navy: #14213d;
+      --soft: #efeae0;
+      box-sizing: border-box;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0e1424;
+        --card: #172038;
+        --ink: #eef0f6;
+        --mut: #9aa4bb;
+        --line: #2a3550;
+        --navy: #0a1020;
+        --soft: #1f2b49;
+        color-scheme: dark;
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #0e1424;
+      --card: #172038;
+      --ink: #eef0f6;
+      --mut: #9aa4bb;
+      --line: #2a3550;
+      --navy: #0a1020;
+      --soft: #1f2b49;
+      color-scheme: dark;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, 'Segoe UI', system-ui, sans-serif;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: Georgia, serif;
+      margin: 0;
+    }
+
+    .w {
+      max-width: 1120px;
+      margin: auto;
+      padding: 0 18px;
+    }
+
+    /* Header & Navigation */
+    header {
+      background: var(--navy);
+      color: #fff;
+      position: sticky;
+      top: env(safe-area-inset-top, 0px);
+      z-index: 10;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.28);
+    }
+
+    header .w {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 62px;
+      gap: 10px;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    .logo b {
+      color: var(--gold);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    nav a, nav button {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 10px;
+      font: 14px system-ui, -apple-system, sans-serif;
+      background: none;
+      border: 0;
+      cursor: pointer;
+      padding: 7px 9px;
+      border-radius: 6px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    nav a:hover, nav button:hover {
+      color: var(--gold);
+    }
+
+    .nav-pill {
+      border: 1px solid rgba(200, 150, 46, 0.55) !important;
+      color: var(--gold) !important;
+      font-weight: 600 !important;
+    }
+
+    .nav-pill:hover {
+      background: var(--gold) !important;
+      color: #14213d !important;
+    }
+
+    .nav-post {
+      background: rgba(255, 255, 255, 0.1) !important;
+      color: #fff !important;
+      font-weight: 600 !important;
+    }
+
+    .nav-post:hover {
+      background: rgba(200, 150, 46, 0.25) !important;
+      color: var(--gold) !important;
+    }
+
+    .badge-cnt {
+      background: var(--gold);
+      color: #14213d;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 10px;
+      margin-left: 3px;
+    }
+
+    /* Hero Section with Skyline SVG */
+    .hero {
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='220' viewBox='0 0 1200 220'%3E%3Cg fill='white' fill-opacity='0.09'%3E%3Crect x='0' y='110' width='60' height='110'/%3E%3Crect x='70' y='60' width='50' height='160'/%3E%3Crect x='130' y='90' width='70' height='130'/%3E%3Crect x='210' y='30' width='55' height='190'/%3E%3Crect x='275' y='100' width='80' height='120'/%3E%3Crect x='365' y='70' width='50' height='150'/%3E%3Crect x='425' y='120' width='70' height='100'/%3E%3Crect x='505' y='20' width='60' height='200'/%3E%3Crect x='575' y='85' width='70' height='135'/%3E%3Crect x='655' y='50' width='55' height='170'/%3E%3Crect x='720' y='110' width='80' height='110'/%3E%3Crect x='810' y='40' width='60' height='180'/%3E%3Crect x='880' y='95' width='70' height='125'/%3E%3Crect x='960' y='65' width='50' height='155'/%3E%3Crect x='1020' y='115' width='80' height='105'/%3E%3Crect x='1110' y='55' width='90' height='165'/%3E%3C/g%3E%3C/svg%3E") center bottom / 1200px 220px repeat-x,
+        radial-gradient(circle at 78% 18%, rgba(200, 150, 46, .38), transparent 42%),
+        linear-gradient(160deg, #0a1020 0%, #14213d 55%, #1f3463 100%);
+      color: #fff;
+      padding: 76px 0 135px;
+      text-align: center;
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .hero h1 {
+      font-size: clamp(28px, 6vw, 48px);
+      text-shadow: 0 2px 14px #0008;
+    }
+
+    .hero p {
+      color: #cfd5e4;
+      max-width: 580px;
+      margin: 12px auto 24px;
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+    }
+
+    /* Filter Bar */
+    .bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+      background: var(--card);
+      padding: 14px;
+      border-radius: 14px;
+      max-width: 920px;
+      margin: auto;
+      box-shadow: 0 12px 34px #0006;
+    }
+
+    select, input, textarea {
+      font: 14px system-ui, -apple-system, sans-serif;
+      padding: 11px 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--card);
+      color: var(--ink);
+    }
+
+    .bar select, .bar input {
+      flex: 1 1 145px;
+    }
+
+    /* Quick Filter Chips */
+    .chips {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 16px;
+    }
+
+    .chip {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #fff;
+      font: 13px system-ui, -apple-system, sans-serif;
+      padding: 6px 13px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .chip:hover, .chip.on {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #14213d;
+      font-weight: 600;
+    }
+
+    /* Buttons */
+    .btn {
+      background: var(--gold);
+      color: #1a1a1a;
+      border: 0;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font: 600 14px system-ui, -apple-system, sans-serif;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: opacity 0.2s ease, transform 0.1s ease;
+    }
+
+    .btn:hover {
+      opacity: 0.92;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn.o {
+      background: none;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+    }
+
+    .btn.s {
+      padding: 7px 12px;
+      font-size: 13px;
+    }
+
+    .btn.wa {
+      background: #25d366;
+      color: #fff;
+    }
+
+    .btn.r {
+      background: #c0392b;
+      color: #fff;
+    }
+
+    .btn.n {
+      background: var(--navy);
+      color: #fff;
+    }
+
+    /* Sections & Property Cards */
+    section {
+      padding: 44px 0;
+    }
+
+    #about {
+      background: var(--card);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      font-size: 28px;
+      margin-bottom: 4px;
+    }
+
+    .sub {
+      color: var(--mut);
+      font-family: system-ui, -apple-system, sans-serif;
+      margin: 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 26px rgba(20, 33, 61, 0.14);
+    }
+
+    .card:active {
+      transform: scale(0.985);
+    }
+    /* Modal & Admin Panel with Smooth Open/Close Animations */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 16, 32, 0.68);
+      backdrop-filter: blur(0px);
+      -webkit-backdrop-filter: blur(0px);
+      z-index: 20;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      overflow-y: auto;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.28s ease, backdrop-filter 0.28s ease, -webkit-backdrop-filter 0.28s ease, visibility 0.28s ease;
+    }
+
+    .modal.on {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    .modal.closing {
+      opacity: 0;
+      backdrop-filter: blur(0px);
+      -webkit-backdrop-filter: blur(0px);
+      transition: opacity 0.22s ease, backdrop-filter 0.22s ease, -webkit-backdrop-filter 0.22s ease;
+    }
+
+    .box {
+      background: var(--card);
+      width: 100%;
+      max-width: 720px;
+      margin: auto;
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.45);
+      border: 1px solid var(--line);
+      transform: translateY(24px) scale(0.93);
+      opacity: 0;
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
+      will-change: transform, opacity;
+    }
+
+    .modal.on .box {
+      transform: translateY(0) scale(1);
+      opacity: 1;
+    }
+
+    .modal.closing .box {
+      transform: translateY(16px) scale(0.95);
+      opacity: 0;
+      transition: transform 0.22s cubic-bezier(0.4, 0, 1, 1), opacity 0.2s ease;
+    }
+
+    /* Staggered Content Entrance inside Modal */
+    @keyframes modalItemUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .modal.on .box > *:not(.x) {
+      animation: modalItemUp 0.36s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    }
+    .modal.on .box > *:nth-child(2) { animation-delay: 0.03s; }
+    .modal.on .box > *:nth-child(3) { animation-delay: 0.06s; }
+    .modal.on .box > *:nth-child(4) { animation-delay: 0.09s; }
+    .modal.on .box > *:nth-child(5) { animation-delay: 0.12s; }
+    .modal.on .box > *:nth-child(6) { animation-delay: 0.15s; }
+    .modal.on .box > *:nth-child(7) { animation-delay: 0.18s; }
+    .modal.on .box > *:nth-child(8) { animation-delay: 0.21s; }
+
+    .box img {
+      width: 100%;
+      max-height: 340px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      transition: opacity 0.2s ease, transform 0.25s ease;
+    }
+
+    .box img.img-swap {
+      opacity: 0.35;
+      transform: scale(0.99);
+    }
+
+    .thumbs {
+      display: flex;
+      gap: 6px;
+      margin: 8px 0;
+      overflow-x: auto;
+    }
+
+    .thumbs img {
+      width: 70px;
+      height: 54px;
+      object-fit: cover;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-bottom: 0;
+      border: 2px solid transparent;
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .thumbs img:hover, .thumbs img.active {
+      border-color: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    .card .b {
+      padding: 14px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .price {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 20px;
+    }
+
+    .meta {
+      color: var(--mut);
+      font: 13px system-ui, -apple-system, sans-serif;
+      margin-top: 4px;
+    }
+
+    .tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: var(--navy);
+      color: #fff;
+      font: 12px system-ui, -apple-system, sans-serif;
+      padding: 4px 10px;
+      border-radius: 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    }
+
+    .tag.s {
+      background: #c0392b;
+    }
+
+    .tag.bk {
+      background: #d35400;
+    }
+
+    .save-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 0;
+      background: rgba(20, 33, 61, 0.78);
+      color: #fff;
+      font-size: 16px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .save-btn:hover {
+      transform: scale(1.08);
+    }
+
+    .save-btn.saved {
+      background: #e74c3c;
+      color: #fff;
+    }
+
+    .rel {
+      position: relative;
+    }
+
+    /* Stats Section */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 14px;
+      text-align: center;
+    }
+
+    .stats div {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 20px;
+      font: 14px system-ui, -apple-system, sans-serif;
+      color: var(--mut);
+    }
+
+    .stats b {
+      display: block;
+      font: 700 30px Georgia, serif;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    /* Contact & Owner Banner Split */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .owner-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 22px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: #cfd5e4;
+      padding: 32px 0;
+      font: 14px system-ui, -apple-system, sans-serif;
+      text-align: center;
+    }
+
+    footer a {
+      color: var(--gold);
+      margin: 0 8px;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Floating WhatsApp Button */
+    .fab {
+      position: fixed;
+      right: 16px;
+      bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+      background: #25d366;
+      color: #fff;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 28px;
+      text-decoration: none;
+      box-shadow: 0 4px 14px #0005;
+      z-index: 8;
+      transition: transform 0.2s ease;
+    }
+
+    .fab:hover {
+      transform: scale(1.06);
+    }
+
+    /* Modal & Admin Panel */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 16, 32, 0.68);
+      backdrop-filter: blur(0px);
+      -webkit-backdrop-filter: blur(0px);
+      z-index: 30;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      overflow-y: auto;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.28s ease, backdrop-filter 0.28s ease, -webkit-backdrop-filter 0.28s ease, visibility 0.28s ease;
+    }
+
+    .modal.on {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    .modal.closing {
+      opacity: 0;
+      backdrop-filter: blur(0px);
+      -webkit-backdrop-filter: blur(0px);
+      transition: opacity 0.22s ease, backdrop-filter 0.22s ease, -webkit-backdrop-filter 0.22s ease;
+    }
+
+    .box {
+      background: var(--card);
+      width: 100%;
+      max-width: 760px;
+      margin: auto;
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.45);
+      border: 1px solid var(--line);
+      transform: translateY(24px) scale(0.93);
+      opacity: 0;
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
+      will-change: transform, opacity;
+    }
+
+    .modal.on .box {
+      transform: translateY(0) scale(1);
+      opacity: 1;
+    }
+
+    .modal.closing .box {
+      transform: translateY(16px) scale(0.95);
+      opacity: 0;
+      transition: transform 0.22s cubic-bezier(0.4, 0, 1, 1), opacity 0.2s ease;
+    }
+
+    .box img {
+      width: 100%;
+      max-height: 340px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      transition: opacity 0.2s ease, transform 0.25s ease;
+    }
+
+    .box img.img-swap {
+      opacity: 0.35;
+      transform: scale(0.99);
+    }
+
+    .thumbs {
+      display: flex;
+      gap: 6px;
+      margin: 8px 0;
+      overflow-x: auto;
+    }
+
+    .thumbs img {
+      width: 70px;
+      height: 54px;
+      object-fit: cover;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-bottom: 0;
+      border: 2px solid transparent;
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .thumbs img:hover, .thumbs img.active {
+      border-color: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    .modal.on {
+      display: block;
+    }
+
+    .box {
+      background: var(--card);
+      max-width: 780px;
+      margin: 16px auto;
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45);
+    }
+
+    .box img {
+      width: 100%;
+      max-height: 340px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+
+    .thumbs {
+      display: flex;
+      gap: 6px;
+      margin: 8px 0;
+      overflow-x: auto;
+    }
+
+    .thumbs img {
+      width: 70px;
+      height: 54px;
+      object-fit: cover;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-bottom: 0;
+      border: 2px solid transparent;
+    }
+
+    .thumbs img:hover {
+      border-color: var(--gold);
+    }
+
+    .f {
+      display: grid;
+      gap: 10px;
+    }
+
+    .f2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .f3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .calc-box {
+      background: var(--soft);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px;
+      margin: 14px 0;
+      font: 13px system-ui, -apple-system, sans-serif;
+    }
+
+    .calc-tabs {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .ctab {
+      background: var(--card);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      padding: 6px 11px;
+      border-radius: 6px;
+      font: 600 12px system-ui, sans-serif;
+      cursor: pointer;
+    }
+
+    .ctab.on {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .calc-res {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 8px;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--line);
+    }
+
+    .calc-res div b {
+      display: block;
+      font-size: 16px;
+      color: var(--gold);
+      margin-top: 2px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+      font: 14px system-ui, -apple-system, sans-serif;
+      flex-wrap: wrap;
+    }
+
+    .empty {
+      text-align: center;
+      color: var(--mut);
+      padding: 36px 16px;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+
+    .x {
+      float: right;
+      background: rgba(128, 128, 128, 0.12);
+      border: 0;
+      border-radius: 50%;
+      width: 34px;
+      height: 34px;
+      display: inline-grid;
+      place-items: center;
+      font-size: 22px;
+      line-height: 1;
+      color: var(--ink);
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .x:hover {
+      background: rgba(200, 150, 46, 0.25);
+      transform: rotate(90deg);
+    }
+
+    @media (max-width: 600px) {
+      .modal {
+        padding: 0;
+        align-items: flex-end;
+      }
+
+      .box {
+        margin: 0;
+        border-radius: 20px 20px 0 0;
+        max-height: 92vh;
+        overflow-y: auto;
+        padding: 20px 18px calc(24px + env(safe-area-inset-bottom, 0px));
+        transform: translateY(100%);
+        opacity: 1;
+      }
+
+      .modal.on .box {
+        transform: translateY(0);
+      }
+
+      .modal.closing .box {
+        transform: translateY(100%);
+        opacity: 1;
+      }
+    }
+
+    @media (max-width: 560px) {
+      nav a {
+        display: none;
+      }
+      .f2 {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Navigation Header -->
+  <header>
+    <div class="w">
+      <div class="logo" id="logoHome">Dream Line <b>Realty</b></div>
+      <nav>
+        <a href="#props">Properties</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button class="nav-post" id="postBtn">+ Post Property</button>
+        <button class="nav-pill" id="savedBtn">♥ Saved <span class="badge-cnt" id="savedCnt">0</span></button>
+        <button class="nav-pill" id="adm">Admin</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner with Search, Budget & Quick Filter Chips -->
+  <div class="hero">
+    <div class="w">
+      <h1>Find Your Dream Property</h1>
+      <p>Flats, plots, shops, villas and rentals. Trusted guidance from first visit to final deal.</p>
+      <div class="bar">
+        <select id="ft" aria-label="Property Type">
+          <option value="">All Types</option>
+          <option>Flat</option>
+          <option>Plot</option>
+          <option>Shop</option>
+          <option>Villa</option>
+          <option>Commercial</option>
+        </select>
+        <select id="fm" aria-label="Buy or Rent">
+          <option value="">Buy / Rent</option>
+          <option>Buy</option>
+          <option>Rent</option>
+        </select>
+        <select id="fb" aria-label="Budget Range">
+          <option value="">Any Budget</option>
+          <optgroup label="Buy Budget">
+            <option value="buy_75l">Buy: Under ₹75 Lakh</option>
+            <option value="buy_1.5c">Buy: ₹75L – ₹1.5 Cr</option>
+            <option value="buy_above">Buy: Above ₹1.5 Cr</option>
+          </optgroup>
+          <optgroup label="Rent Budget">
+            <option value="rent_35k">Rent: Under ₹35,000/mo</option>
+            <option value="rent_1l">Rent: ₹35k – ₹1 Lakh/mo</option>
+            <option value="rent_above">Rent: Above ₹1 Lakh/mo</option>
+          </optgroup>
+        </select>
+        <input id="fc" placeholder="City / Area (e.g. Borivali, Thane)" aria-label="City or Area">
+        <button class="btn" id="go">Search</button>
+      </div>
+
+      <!-- Quick One-Tap Filter Chips -->
+      <div class="chips" id="qChips">
+        <button class="chip on" data-chip="all">All Listings</button>
+        <button class="chip" data-chip="featured">★ Featured</button>
+        <button class="chip" data-chip="2bhk">2BHK Flats</button>
+        <button class="chip" data-chip="1bhk">1BHK Flats</button>
+        <button class="chip" data-chip="rent">For Rent</button>
+        <button class="chip" data-chip="plot">Plots</button>
+        <button class="chip" data-chip="commercial">Shops & Offices</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Property Listings Grid -->
+  <section id="props">
+    <div class="w">
+      <div class="sec-head">
+        <div>
+          <h2>Our Properties</h2>
+          <p class="sub" id="resCount">Handpicked listings, updated regularly.</p>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <select id="fsort" aria-label="Sort Properties" style="padding:8px 10px;font-size:13px">
+            <option value="featured">Sort: Featured First</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="newest">Newest Added</option>
+          </select>
+          <button class="btn o s" id="resetFilter" style="display:none">Clear Filters</button>
+        </div>
+      </div>
+      <div class="grid" id="list"></div>
+    </div>
+  </section>
+
+  <!-- Live Stats Section -->
+  <section style="padding-top:10px">
+    <div class="w stats">
+      <div><b id="n1">32</b>Active Listings</div>
+      <div><b id="n2">2</b>Properties Sold</div>
+      <div><b>100%</b>Genuine Deals</div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="w">
+      <h2>About Dream Line Realty</h2>
+      <p class="sub" id="about-t" style="max-width:740px;line-height:1.65;margin-top:8px"></p>
+      <p class="sub" id="rera" style="margin-top:10px;font-weight:600;color:var(--gold)"></p>
+    </div>
+  </section>
+
+  <!-- Contact & Owner Lead Split Section -->
+  <section id="contact">
+    <div class="w contact-grid">
+      <div>
+        <h2>Get in Touch</h2>
+        <p class="sub" style="margin-bottom:16px">Tell us what you need and we will reply on WhatsApp.</p>
+        <div class="f">
+          <input id="qn" placeholder="Your name">
+          <input id="qr" placeholder="Requirement (e.g. 2BHK flat in Borivali, budget 1.4 Cr)">
+          <button class="btn wa" id="qs">Send on WhatsApp</button>
+        </div>
+      </div>
+
+      <div class="owner-card">
+        <h3 style="font-size:21px;margin-bottom:6px">Want to Sell or Rent Your Property?</h3>
+        <p class="sub" style="font-size:14px;line-height:1.55;margin-bottom:14px">
+          Property owners can submit flat, plot, shop, or office details directly to our team for verified buyers and tenants.
+        </p>
+        <button class="btn" id="postBtn2">+ Post Your Property Free</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div id="soc" style="margin-bottom:8px"></div>
+    <p style="margin:6px 0">© Dream Line Realty. All rights reserved.</p>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="fab" id="fab" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Modal Container -->
+  <div class="modal" id="m">
+    <div class="box" id="mb"></div>
+  </div>
+
+  <script>
+    const STORAGE_KEY_PROPS = 'dlr_properties_v2';
+    const STORAGE_KEY_SETTINGS = 'dlr_settings_v2';
+    const STORAGE_KEY_SAVED = 'dlr_saved_v2';
+
+    const DEFAULT_SETTINGS = {
+      whatsapp: '8652810734',
+      instagram: '',
+      facebook: '',
+      youtube: '',
+      maps: '',
+      rera: '',
+      adminPin: '',
+      firebaseConfig: '',
+      about: 'Dream Line Realty helps you buy, sell and rent flats, plots, shops and more with honest advice and complete paperwork support across Mumbai, Thane, Palghar & Navi Mumbai.'
+    };
+
+    // Pre-populated 34 Mumbai, Thane, Palghar & Navi Mumbai Properties (32 Active, 2 Sold)
+    const INITIAL_PROPERTIES = [
+      {
+        id: 'p101',
+        title: '2BHK Flat in Goregaon East',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Goregaon East, Mumbai',
+        price: 18500000,
+        area: '680 sq ft carpet',
+        bhk: '2BHK',
+        desc: 'Spacious 2BHK apartment in a well-maintained gated society in Goregaon East. Close to Western Express Highway, Oberoi Mall, and metro station. Includes covered parking, 24x7 security, and power backup.',
+        status: 'Available',
+        featured: true,
+        photos: [],
+        ts: 1734528034000
+      },
+      {
+        id: 'p102',
+        title: '2BHK Flat in Thane West',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Thane West, Thane',
+        price: 15500000,
+        area: '700 sq ft carpet',
+        bhk: '2BHK',
+        desc: 'Modern 2BHK flat located off Ghodbunder Road, Thane West. Excellent ventilation, modular kitchen, clubhouse access, swimming pool, and landscaped garden.',
+        status: 'Available',
+        featured: true,
+        photos: [],
+        ts: 1734528033000
+      },
+      {
+        id: 'p103',
+        title: '2BHK Flat near Lokhandwala, Kandivali West',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Kandivali West, Mumbai',
+        price: 13500000,
+        area: '720 sq ft carpet',
+        bhk: '2BHK',
+        desc: 'Prime 2BHK residence near Lokhandwala Complex, Kandivali West. Peaceful locality with easy access to schools, hospitals, markets, and Link Road.',
+        status: 'Available',
+        featured: true,
+        photos: [],
+        ts: 1734528032000
+      },
+      {
+        id: 'p104',
+        title: '2BHK Flat near IC Colony, Borivali West',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Borivali West, Mumbai',
+        price: 15500000,
+        area: '750 sq ft carpet',
+        bhk: '2BHK',
+        desc: 'Bright and airy 2BHK flat in the heart of IC Colony, Borivali West. OC received building with lift, CCTV surveillance, and reserved car parking.',
+        status: 'Available',
+        featured: true,
+        photos: [],
+        ts: 1734528031000
+      },
+      {
+        id: 'p105',
+        title: '2BHK Flat near Kandivali East Station',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Kandivali East, Mumbai',
+        price: 9800000,
+        area: '680 sq ft carpet',
+        bhk: '2BHK',
+        desc: 'Walkable distance from Kandivali East railway station and Western Express Highway. Ready-to-move 2BHK flat ideal for families and commuters.',
+        status: 'Available',
+        featured: true,
+        photos: [],
+        ts: 1734528030000
+      },
+      {
+        id: 'p106',
+        title: '1BHK Flat in Borivali West',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Borivali West, Mumbai',
+        price: 7500000,
+        area: '450 sq ft carpet',
+        bhk: '1BHK',
+        desc: 'Cozy and well-planned 1BHK apartment in Borivali West with piped gas, 24-hour water supply, and close proximity to market and transport.',
+        status: 'Available',
+        featured: true,
+        photos: [],
+        ts: 1734528029000
+      },
+      {
+        id: 'p107',
+        title: '1BHK Flat in Andheri West',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Andheri West, Mumbai',
+        price: 16500000,
+        area: '500 sq ft carpet',
+        bhk: '1BHK',
+        desc: 'Well-connected 1BHK apartment in Andheri West near metro station and DN Nagar. High rental yield and prime residential neighborhood.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528028000
+      },
+      {
+        id: 'p108',
+        title: '2BHK Flat for Rent in Andheri East',
+        type: 'Flat',
+        mode: 'Rent',
+        city: 'Andheri East, Mumbai',
+        price: 55000,
+        area: '750 sq ft',
+        bhk: '2BHK',
+        desc: 'Semi-furnished 2BHK flat available for rent in Andheri East. Close to SEEPZ, MIDC, and Western Express Highway metro. Suitable for families and working professionals.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528027000
+      },
+      {
+        id: 'p109',
+        title: '1BHK Flat for Rent in Goregaon West',
+        type: 'Flat',
+        mode: 'Rent',
+        city: 'Goregaon West, Mumbai',
+        price: 32000,
+        area: '520 sq ft',
+        bhk: '1BHK',
+        desc: 'Clean, airy 1BHK rental flat in Goregaon West near Link Road. Equipped with modular kitchen cabinets, geyser, and 24x7 security.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528026000
+      },
+      {
+        id: 'p110',
+        title: '3BHK Flat in Malad East',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Malad East, Mumbai',
+        price: 24000000,
+        area: '1000 sq ft carpet',
+        bhk: '3BHK',
+        desc: 'Luxurious 3BHK apartment in a high-rise tower in Malad East. Panoramic city views, gym, podium garden, and 2 covered car parks.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528025000
+      },
+      {
+        id: 'p111',
+        title: 'Showroom in Malad West',
+        type: 'Commercial',
+        mode: 'Rent',
+        city: 'Malad West, Mumbai',
+        price: 150000,
+        area: '900 sq ft',
+        bhk: '',
+        desc: 'High-visibility ground floor commercial showroom on Link Road, Malad West. Wide glass frontage, high footfall, ideal for retail brands, banks, or clinics.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528024000
+      },
+      {
+        id: 'p112',
+        title: '2BHK Flat in Mira Road West',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Mira Road West, Thane',
+        price: 9200000,
+        area: '650 sq ft carpet',
+        bhk: '2BHK',
+        desc: 'Ready-to-move 2BHK flat in a modern complex in Mira Road West. Close to station, schools, shopping malls, and hospitals.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528023000
+      },
+      {
+        id: 'p113',
+        title: '1BHK Flat for Rent in Bhayandar East',
+        type: 'Flat',
+        mode: 'Rent',
+        city: 'Bhayandar East, Thane',
+        price: 16000,
+        area: '450 sq ft',
+        bhk: '1BHK',
+        desc: 'Affordable 1BHK flat for rent in Bhayandar East, 7 minutes from railway station. Peaceful society with uninterrupted water supply.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528022000
+      },
+      {
+        id: 'p114',
+        title: '2BHK Flat in Virar West',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Virar West, Palghar',
+        price: 5800000,
+        area: '640 sq ft carpet',
+        bhk: '2BHK',
+        desc: 'Spacious 2BHK flat in a township project in Virar West. Clubhouse, children play area, landscaped gardens, and OC received.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528021000
+      },
+      {
+        id: 'p115',
+        title: 'NA Plot in Nalasopara',
+        type: 'Plot',
+        mode: 'Buy',
+        city: 'Nalasopara East, Palghar',
+        price: 3200000,
+        area: '800 sq ft',
+        bhk: '',
+        desc: 'Clear-title Non-Agricultural (NA) residential plot in Nalasopara East with road access, electricity, and water connection nearby. Great for bungalow or investment.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528020000
+      },
+      {
+        id: 'p116',
+        title: '1BHK Flat in Mulund West',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Mulund West, Mumbai',
+        price: 12500000,
+        area: '480 sq ft carpet',
+        bhk: '1BHK',
+        desc: 'Prime 1BHK apartment near LBS Marg, Mulund West. Walking distance to Mulund station, R-Mall, and top schools.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528019000
+      },
+      {
+        id: 'p117',
+        title: '2BHK Flat in Powai',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Powai, Mumbai',
+        price: 26000000,
+        area: '800 sq ft carpet',
+        bhk: '2BHK',
+        desc: 'Premium 2BHK residence in Powai with serene views, modern amenities, clubhouse, swimming pool, and quick connectivity to JVLR and Hiranandani Gardens.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528018000
+      },
+      {
+        id: 'p118',
+        title: '2BHK Flat in Kharghar',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Kharghar, Navi Mumbai',
+        price: 11500000,
+        area: '680 sq ft carpet',
+        bhk: '2BHK',
+        desc: 'Well-designed 2BHK flat in prime sector of Kharghar, Navi Mumbai. Close to Central Park, Golf Course, and upcoming metro connectivity.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528017000
+      },
+      {
+        id: 'p119',
+        title: 'Office Space in Bandra Kurla Complex',
+        type: 'Commercial',
+        mode: 'Rent',
+        city: 'BKC, Mumbai',
+        price: 320000,
+        area: '1200 sq ft',
+        bhk: '',
+        desc: 'Grade-A furnished commercial office space in Bandra Kurla Complex (BKC). Includes reception, conference room, cabins, workstations, and 2 reserved parking slots.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528016000
+      },
+      {
+        id: 'p120',
+        title: '1BHK Flat in Thakur Village, Kandivali East',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Kandivali East, Mumbai',
+        price: 8900000,
+        area: '520 sq ft carpet',
+        bhk: '1BHK',
+        desc: 'Well-maintained 1BHK apartment in Thakur Village, Kandivali East. Surrounded by gardens, malls, banks, and schools.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528015000
+      },
+      {
+        id: 'p121',
+        title: '1BHK Flat for Rent in Kandivali East',
+        type: 'Flat',
+        mode: 'Rent',
+        city: 'Kandivali East, Mumbai',
+        price: 24000,
+        area: '500 sq ft',
+        bhk: '1BHK',
+        desc: 'Neat 1BHK apartment for rent in Kandivali East near Western Express Highway. Lift building with security and open parking.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528014000
+      },
+      {
+        id: 'p122',
+        title: 'Shop in Poisar Market, Kandivali West',
+        type: 'Shop',
+        mode: 'Rent',
+        city: 'Kandivali West, Mumbai',
+        price: 65000,
+        area: '250 sq ft',
+        bhk: '',
+        desc: 'Prime retail shop on rent in busy Poisar Market, Kandivali West. Suitable for grocery, pharmacy, salon, mobile store, or boutique.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528013000
+      },
+      {
+        id: 'p123',
+        title: '3BHK Flat in Borivali East, Near National Park',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Borivali East, Mumbai',
+        price: 21000000,
+        area: '1050 sq ft carpet',
+        bhk: '3BHK',
+        desc: 'Expansive 3BHK flat overlooking Sanjay Gandhi National Park greenery in Borivali East. Peaceful ambiance, fresh air, and quick highway access.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528012000
+      },
+      {
+        id: 'p124',
+        title: '1BHK Flat for Rent in Borivali West',
+        type: 'Flat',
+        mode: 'Rent',
+        city: 'Borivali West, Mumbai',
+        price: 28000,
+        area: '480 sq ft',
+        bhk: '1BHK',
+        desc: 'Well-kept 1BHK flat for rent in Borivali West near Shimpoli metro station. Ideal for small families or couples.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528011000
+      },
+      {
+        id: 'p125',
+        title: 'Office Space in Borivali West',
+        type: 'Commercial',
+        mode: 'Rent',
+        city: 'Borivali West, Mumbai',
+        price: 85000,
+        area: '600 sq ft',
+        bhk: '',
+        desc: 'Commercial office space near Borivali West railway station. Ideal for CA firms, consultancies, IT startups, and clinics.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528010000
+      },
+      {
+        id: 'p126',
+        title: 'Villa Plot in Gorai, Borivali',
+        type: 'Plot',
+        mode: 'Buy',
+        city: 'Gorai, Borivali West',
+        price: 9500000,
+        area: '1500 sq ft',
+        bhk: '',
+        desc: 'Scenic villa plot in Gorai, Borivali West. Clear title, demarcated boundaries, peaceful coastal breeze—perfect for a weekend home or private villa.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528009000
+      },
+      {
+        id: 'p127',
+        title: '2BHK Flat in Malad West',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Malad West, Mumbai',
+        price: 16500000,
+        area: '700 sq ft carpet',
+        bhk: '2BHK',
+        desc: 'Modern 2BHK flat near Orlem and Evershine Nagar, Malad West. Close to Mindspace, Link Road, and Infinity Mall.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528008000
+      },
+      {
+        id: 'p128',
+        title: '2BHK Flat in Dahisar West',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Dahisar West, Mumbai',
+        price: 11500000,
+        area: '640 sq ft carpet',
+        bhk: '2BHK',
+        desc: 'Newly renovated 2BHK flat in Dahisar West close to Link Road and metro station. Vastu compliant, bright interiors, and society parking.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528007000
+      },
+      {
+        id: 'p129',
+        title: '1BHK Flat in Bhayandar West',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Bhayandar West, Thane',
+        price: 6200000,
+        area: '430 sq ft carpet',
+        bhk: '1BHK',
+        desc: 'Well-maintained 1BHK flat in Bhayandar West near Maxus Mall. Deal closed through Dream Line Realty.',
+        status: 'Sold',
+        featured: false,
+        photos: [],
+        ts: 1734528006000
+      },
+      {
+        id: 'p130',
+        title: '3BHK Luxury Flat, Kandivali West (Charkop)',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Kandivali West, Mumbai',
+        price: 18500000,
+        area: '1100 sq ft carpet',
+        bhk: '3BHK',
+        desc: 'Spacious 3BHK luxury flat in Charkop, Kandivali West. Wide living room, master bedroom with attached bath, modular kitchen, and reserved parking.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528005000
+      },
+      {
+        id: 'p131',
+        title: '2BHK Flat for Rent in Borivali East',
+        type: 'Flat',
+        mode: 'Rent',
+        city: 'Borivali East, Mumbai',
+        price: 38000,
+        area: '700 sq ft',
+        bhk: '2BHK',
+        desc: 'Spacious 2BHK flat on rent in Borivali East near Western Express Highway and Devipada Metro. Family preferred.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528004000
+      },
+      {
+        id: 'p132',
+        title: 'Shop on Main Road, Dahisar East',
+        type: 'Shop',
+        mode: 'Buy',
+        city: 'Dahisar East, Mumbai',
+        price: 12000000,
+        area: '300 sq ft',
+        bhk: '',
+        desc: 'Commercial road-facing shop for sale on main road in Dahisar East. High footfall area, suitable for self-use or steady rental income.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528003000
+      },
+      {
+        id: 'p133',
+        title: 'Residential Plot in Vasai West',
+        type: 'Plot',
+        mode: 'Buy',
+        city: 'Vasai West, Palghar',
+        price: 4500000,
+        area: '1000 sq ft',
+        bhk: '',
+        desc: 'Clear-title residential plot in green belt of Vasai West. Good road connectivity, water & electricity available.',
+        status: 'Available',
+        featured: false,
+        photos: [],
+        ts: 1734528002000
+      },
+      {
+        id: 'p134',
+        title: '2BHK Flat in Mira Road East',
+        type: 'Flat',
+        mode: 'Buy',
+        city: 'Mira Road East, Thane',
+        price: 8900000,
+        area: '620 sq ft carpet',
+        bhk: '2BHK',
+        desc: '2BHK apartment in prime locality of Mira Road East. Successfully sold via Dream Line Realty.',
+        status: 'Sold',
+        featured: false,
+        photos: [],
+        ts: 1734528001000
+      }
+    ];
+
+    let P = [];
+    let S = {};
+    let savedIds = [];
+    let activeChip = 'all';
+    let adminUnlocked = false;
+    let firebaseReady = false;
+    let firebaseDbUrl = '';
+
+    const $ = id => document.getElementById(id);
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({
+      '&': '&amp;',
+      '<': '&lt;',
+      '>': '&gt;',
+      '"': '&quot;',
+      "'": '&#39;'
+    }[c]));
+
+    const wa = () => '91' + String(S.whatsapp || '8652810734').replace(/\D/g, '').slice(-10);
+
+    const fmt = n => {
+      n = +n;
+      if (n >= 1e7) return '₹' + (n / 1e7).toFixed(2).replace(/\.?0+$/, '') + ' Cr';
+      if (n >= 1e5) return '₹' + (n / 1e5).toFixed(2).replace(/\.?0+$/, '') + ' Lakh';
+      return '₹' + Math.round(n).toLocaleString('en-IN');
+    };
+
+    function showToast(text) {
+      const t = $('toast');
+      t.textContent = text;
+      t.classList.add('on');
+      clearTimeout(t._timer);
+      t._timer = setTimeout(() => t.classList.remove('on'), 2800);
+    }
+
+    function loadState() {
+      try {
+        const sp = localStorage.getItem(STORAGE_KEY_PROPS);
+        const ss = localStorage.getItem(STORAGE_KEY_SETTINGS);
+        const sv = localStorage.getItem(STORAGE_KEY_SAVED);
+        P = sp ? JSON.parse(sp) : JSON.parse(JSON.stringify(INITIAL_PROPERTIES));
+        S = ss ? { ...DEFAULT_SETTINGS, ...JSON.parse(ss) } : { ...DEFAULT_SETTINGS };
+        savedIds = sv ? JSON.parse(sv) : [];
+        if (!sp) saveProps();
+        if (!ss) saveSettings();
+      } catch (e) {
+        P = JSON.parse(JSON.stringify(INITIAL_PROPERTIES));
+        S = { ...DEFAULT_SETTINGS };
+        savedIds = [];
+      }
+    }
+
+    function saveProps() {
+      try {
+        localStorage.setItem(STORAGE_KEY_PROPS, JSON.stringify(P));
+      } catch (e) {
+        showToast('Storage full! Export JSON backup & reduce photo sizes.');
+      }
+      pushToCloud();
+    }
+
+    function saveSettings() {
+      try {
+        localStorage.setItem(STORAGE_KEY_SETTINGS, JSON.stringify(S));
+      } catch (e) {}
+    }
+
+    function saveShortlist() {
+      try {
+        localStorage.setItem(STORAGE_KEY_SAVED, JSON.stringify(savedIds));
+      } catch (e) {}
+      $('savedCnt').textContent = savedIds.length;
+    }
+
+    // Optional Firebase Realtime Database REST Sync
+    function initCloudSync() {
+      if (!S.firebaseConfig || !S.firebaseConfig.trim()) return;
+      try {
+        const cfg = JSON.parse(S.firebaseConfig);
+        if (cfg.databaseURL) {
+          firebaseDbUrl = cfg.databaseURL.replace(/\/$/, '');
+          firebaseReady = true;
+          pullFromCloud();
+        }
+      } catch (e) {
+        console.warn('Invalid Firebase config JSON');
+      }
+    }
+
+    async function pullFromCloud() {
+      if (!firebaseReady || !firebaseDbUrl) return;
+      try {
+        const res = await fetch(firebaseDbUrl + '/dreamline_props.json');
+        if (!res.ok) return;
+        const data = await res.json();
+        if (Array.isArray(data) && data.length) {
+          P = data;
+          localStorage.setItem(STORAGE_KEY_PROPS, JSON.stringify(P));
+          render();
+        }
+      } catch (e) {}
+    }
+
+    async function pushToCloud() {
+      if (!firebaseReady || !firebaseDbUrl) return;
+      try {
+        await fetch(firebaseDbUrl + '/dreamline_props.json', {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(P)
+        });
+      } catch (e) {}
+    }
+
+    // SVG Fallback Artwork
+    const W = (x, y, c, r, s = 14, g = 8) => {
+      let o = '';
+      for (let i = 0; i < c; i++) {
+        for (let j = 0; j < r; j++) {
+          o += `<rect x='${x + i * (s + g)}' y='${y + j * (s + g)}' width='${s}' height='${s}' fill='#ffe9a8'/>`;
+        }
+      }
+      return o;
+    };
+
+    const art = t => {
+      const B = {
+        Flat: `<rect x='70' y='40' width='100' height='130' fill='#f3efe6'/>${W(82, 52, 3, 5, 16, 8)}<rect x='180' y='80' width='80' height='90' fill='#e3dcc9'/>${W(190, 90, 2, 3, 16, 10)}<rect x='270' y='105' width='50' height='65' fill='#d8cfb8'/>${W(278, 113, 1, 2, 14, 10)}`,
+        Villa: `<rect x='100' y='95' width='160' height='75' fill='#f3efe6'/><polygon points='90,95 180,40 270,95' fill='#a8412f'/><rect x='165' y='125' width='30' height='45' fill='#5b3a29'/>${W(115, 108, 1, 1, 24)}${W(218, 108, 1, 1, 24)}`,
+        Shop: `<rect x='80' y='80' width='200' height='90' fill='#f3efe6'/><rect x='70' y='66' width='220' height='22' fill='#c8962e'/><rect x='100' y='105' width='90' height='55' fill='#9fd0e6'/><rect x='215' y='105' width='40' height='65' fill='#5b3a29'/>`,
+        Commercial: `<rect x='110' y='20' width='90' height='150' fill='#9fb6d6'/>${W(120, 30, 4, 6, 12, 6)}<rect x='210' y='70' width='60' height='100' fill='#7f98bc'/>${W(218, 80, 3, 4, 12, 6)}`,
+        Plot: `<polygon points='40,170 320,170 280,120 80,120' fill='#6b8f47'/><rect x='150' y='88' width='6' height='50' fill='#5b3a29'/><rect x='120' y='70' width='66' height='26' rx='3' fill='#f3efe6'/><text x='153' y='88' font-size='13' text-anchor='middle' fill='#14213d' font-family='sans-serif' font-weight='bold'>PLOT</text><circle cx='60' cy='125' r='20' fill='#4f7a3a'/><circle cx='300' cy='120' r='24' fill='#4f7a3a'/>`
+      };
+      return 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 200'><defs><linearGradient id='g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#1f3463'/><stop offset='1' stop-color='#e8b04a'/></linearGradient></defs><rect width='360' height='200' fill='url(#g)'/><circle cx='300' cy='45' r='20' fill='#ffe29a'/>${B[t] || B.Flat}<rect y='168' width='360' height='32' fill='#2c3a2a'/></svg>`);
+    };
+
+    const link = t => 'https://wa.me/' + wa() + '?text=' + encodeURIComponent(t);
+
+    function matchBudget(p, b) {
+      if (!b) return true;
+      if (b === 'buy_75l') return p.mode === 'Buy' && p.price <= 7500000;
+      if (b === 'buy_1.5c') return p.mode === 'Buy' && p.price > 7500000 && p.price <= 15000000;
+      if (b === 'buy_above') return p.mode === 'Buy' && p.price > 15000000;
+      if (b === 'rent_35k') return p.mode === 'Rent' && p.price <= 35000;
+      if (b === 'rent_1l') return p.mode === 'Rent' && p.price > 35000 && p.price <= 100000;
+      if (b === 'rent_above') return p.mode === 'Rent' && p.price > 100000;
+      return true;
+    }
+
+    function matchChip(p) {
+      if (activeChip === 'all') return true;
+      if (activeChip === 'featured') return !!p.featured;
+      if (activeChip === '2bhk') return (p.bhk || '').toLowerCase() === '2bhk' || p.title.toLowerCase().includes('2bhk');
+      if (activeChip === '1bhk') return (p.bhk || '').toLowerCase() === '1bhk' || p.title.toLowerCase().includes('1bhk');
+      if (activeChip === 'rent') return p.mode === 'Rent';
+      if (activeChip === 'plot') return p.type === 'Plot';
+      if (activeChip === 'commercial') return p.type === 'Shop' || p.type === 'Commercial';
+      return true;
+    }
+
+    function render() {
+      $('fab').href = link('Hello Dream Line Realty, I want to know about your properties.');
+      $('about-t').textContent = S.about || DEFAULT_SETTINGS.about;
+      $('rera').textContent = S.rera ? 'MahaRERA Reg No: ' + S.rera : '';
+      $('savedCnt').textContent = savedIds.length;
+
+      let s = '';
+      [
+        ['instagram', 'Instagram'],
+        ['facebook', 'Facebook'],
+        ['youtube', 'YouTube'],
+        ['maps', 'Google Maps']
+      ].forEach(([k, n]) => {
+        if (/^https?:\/\//.test(S[k] || '')) {
+          s += `<a href="${esc(S[k])}" target="_blank" rel="noopener">${n}</a>`;
+        }
+      });
+      s += `<a href="${link('Hello Dream Line Realty')}" target="_blank" rel="noopener">WhatsApp</a>`;
+      $('soc').innerHTML = s;
+
+      const t = $('ft').value;
+      const m = $('fm').value;
+      const b = $('fb').value;
+      const c = $('fc').value.toLowerCase().trim();
+      const sort = $('fsort').value;
+
+      const hasFilter = !!(t || m || b || c || activeChip !== 'all');
+      $('resetFilter').style.display = hasFilter ? 'inline-flex' : 'none';
+
+      const L = P.filter(p =>
+        (!t || p.type === t) &&
+        (!m || p.mode === m) &&
+        matchBudget(p, b) &&
+        matchChip(p) &&
+        (!c || (p.city + ' ' + p.title + ' ' + (p.bhk || '')).toLowerCase().includes(c))
+      );
+
+      if (sort === 'low') {
+        L.sort((a, b) => a.price - b.price);
+      } else if (sort === 'high') {
+        L.sort((a, b) => b.price - a.price);
+      } else if (sort === 'newest') {
+        L.sort((a, b) => (b.ts || 0) - (a.ts || 0));
+      } else {
+        L.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || (b.ts || 0) - (a.ts || 0));
+      }
+
+      $('resCount').textContent = hasFilter
+        ? `Showing ${L.length} matching propert${L.length === 1 ? 'y' : 'ies'}`
+        : 'Handpicked listings, updated regularly.';
+
+      $('list').innerHTML = L.length
+        ? L.map(p => {
+            const thumb = p.photos && p.photos.length ? p.photos[0] : art(p.type);
+            const isSold = p.status === 'Sold';
+            const isBooked = p.status === 'Booked';
+            const badgeText = isSold ? 'Sold' : isBooked ? 'Booked' : p.featured ? '★ Featured' : p.mode;
+            const badgeClass = isSold ? 's' : isBooked ? 'bk' : '';
+            const isSaved = savedIds.includes(p.id);
+
+            return `<div class="card" data-id="${esc(p.id)}">
+              <div class="rel">
+                <span class="tag ${badgeClass}">${esc(badgeText)}</span>
+                <button class="save-btn ${isSaved ? 'saved' : ''}" data-save="${esc(p.id)}" title="Shortlist Property" aria-label="Save Property">${isSaved ? '♥' : '♡'}</button>
+                <img loading="lazy" src="${thumb}" alt="${esc(p.title)}">
+              </div>
+              <div class="b">
+                <div>
+                  <div class="price">${fmt(p.price)}${p.mode === 'Rent' ? ' /mo' : ''}</div>
+                  <h3 style="font-size:17px;margin:4px 0;line-height:1.35">${esc(p.title)}</h3>
+                </div>
+                <div class="meta">📍 ${esc(p.city)} · ${esc(p.type)}${p.area ? ' · ' + esc(p.area) : ''}</div>
+              </div>
+            </div>`;
+          }).join('')
+        : '<div class="empty" style="grid-column:1/-1">No properties found matching your filters. Try clearing filters or contact us on WhatsApp.</div>';
+
+      $('n1').textContent = P.filter(p => p.status !== 'Sold').length;
+      $('n2').textContent = P.filter(p => p.status === 'Sold').length;
+    }
+
+    // Modal Helpers with Smooth Open & Close Transitions
+    let modalCloseTimer = null;
+
+    function openModal(html) {
+      clearTimeout(modalCloseTimer);
+      const modal = $('m');
+      modal.classList.remove('closing');
+      $('mb').innerHTML = '<button class="x" id="cx" aria-label="Close">×</button>' + html;
+      modal.scrollTop = 0;
+      $('mb').scrollTop = 0;
+      // Trigger reflow so transition runs smoothly every time
+      void modal.offsetWidth;
+      modal.classList.add('on');
+      document.body.style.overflow = 'hidden';
+      $('cx').onclick = closeModal;
+    }
+
+    function closeModal() {
+      const modal = $('m');
+      if (!modal.classList.contains('on')) return;
+      modal.classList.add('closing');
+      clearTimeout(modalCloseTimer);
+      modalCloseTimer = setTimeout(() => {
+        modal.classList.remove('on', 'closing');
+        document.body.style.overflow = '';
+      }, 220);
+    }
+
+    // Close modal when clicking backdrop or pressing Escape
+    $('m').onclick = e => {
+      if (e.target === $('m')) closeModal();
+    };
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && $('m').classList.contains('on')) closeModal();
+    });
+
+    // Card Click & Save Toggle
+    $('list').onclick = e => {
+      const saveBtn = e.target.closest('[data-save]');
+      if (saveBtn) {
+        e.stopPropagation();
+        toggleSave(saveBtn.dataset.save);
+        return;
+      }
+      const c = e.target.closest('.card');
+      if (c) detail(c.dataset.id);
+    };
+
+    function toggleSave(id) {
+      const idx = savedIds.indexOf(id);
+      if (idx > -1) {
+        savedIds.splice(idx, 1);
+        showToast('Removed from shortlist');
+      } else {
+        savedIds.push(id);
+        showToast('Saved to shortlist ♥');
+      }
+      saveShortlist();
+      render();
+    }
+
+    // Property Detail View with Direct Share Link, Print Brochure, Calculators & Site Visit Booking
+    function detail(id) {
+      const p = P.find(x => x.id === id);
+      if (!p) return;
+
+      try {
+        const url = new URL(window.location);
+        url.searchParams.set('property', p.id);
+        window.history.replaceState({}, '', url);
+      } catch (e) {}
+
+      const hasPhotos = p.photos && p.photos.length > 0;
+      const mainImg = hasPhotos ? p.photos[0] : art(p.type);
+      const thumbsHtml = hasPhotos
+        ? `<div class="thumbs">${p.photos.map(src => `<img src="${src}" data-s="${src}" alt="Property photo">`).join('')}</div>`
+        : '';
+
+      const isSaved = savedIds.includes(p.id);
+      const isBuy = p.mode === 'Buy' && p.price > 0;
+
+      const calcSection = isBuy ? `
+        <div class="calc-box">
+          <div class="calc-tabs">
+            <button class="ctab on" data-ct="emi">Home Loan EMI</button>
+            <button class="ctab" data-ct="stamp">MH Stamp Duty & Reg</button>
+            <button class="ctab" data-ct="yield">Rental Yield</button>
+          </div>
+
+          <div id="pane-emi">
+            <div class="f3">
+              <div>
+                <label style="font-size:11px;color:var(--mut)">Down Payment (%)</label>
+                <input id="c-dp" type="number" value="20" min="0" max="90" style="width:100%;padding:7px">
+              </div>
+              <div>
+                <label style="font-size:11px;color:var(--mut)">Interest Rate (% p.a.)</label>
+                <input id="c-rt" type="number" value="8.5" step="0.1" min="1" max="20" style="width:100%;padding:7px">
+              </div>
+              <div>
+                <label style="font-size:11px;color:var(--mut)">Loan Tenure (Years)</label>
+                <input id="c-yr" type="number" value="20" min="1" max="30" style="width:100%;padding:7px">
+              </div>
+            </div>
+            <div class="calc-res">
+              <div>Loan Amount<b id="r-loan">-</b></div>
+              <div>Monthly EMI<b id="r-emi">-</b></div>
+              <div>Total Interest<b id="r-int">-</b></div>
+            </div>
+          </div>
+
+          <div id="pane-stamp" style="display:none">
+            <div class="f2">
+              <div>
+                <label style="font-size:11px;color:var(--mut)">Buyer Category (Maharashtra)</label>
+                <select id="c-buyer" style="width:100%;padding:7px">
+                  <option value="0.06">Male / Joint Buyer (6% Stamp Duty)</option>
+                  <option value="0.05">Female Sole Buyer (5% Stamp Duty)</option>
+                </select>
+              </div>
+              <div>
+                <label style="font-size:11px;color:var(--mut)">Registration Fee (Est.)</label>
+                <input type="text" value="₹30,000 (Capped)" disabled style="width:100%;padding:7px;opacity:0.8">
+              </div>
+            </div>
+            <div class="calc-res">
+              <div>Stamp Duty<b id="r-sd">-</b></div>
+              <div>Registration<b id="r-reg">₹30,000</b></div>
+              <div>Est. All-Inclusive Total<b id="r-tot">-</b></div>
+            </div>
+          </div>
+
+          <div id="pane-yield" style="display:none">
+            <div class="f2">
+              <div>
+                <label style="font-size:11px;color:var(--mut)">Expected Monthly Rent (₹)</label>
+                <input id="c-mrent" type="number" value="${Math.round((p.price * 0.0028) / 1000) * 1000}" style="width:100%;padding:7px">
+              </div>
+              <div>
+                <label style="font-size:11px;color:var(--mut)">Property Value</label>
+                <input type="text" value="${fmt(p.price)}" disabled style="width:100%;padding:7px;opacity:0.8">
+              </div>
+            </div>
+            <div class="calc-res">
+              <div>Annual Rent<b id="r-arent">-</b></div>
+              <div>Gross Rental Yield<b id="r-yld">-</b></div>
+            </div>
+          </div>
+        </div>
+      ` : '';
+
+      openModal(`
+        <img id="big" src="${mainImg}" alt="${esc(p.title)}">
+        ${thumbsHtml}
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+          <div class="price">${fmt(p.price)}${p.mode === 'Rent' ? ' /mo' : ''}</div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap">
+            <button class="btn o s" id="copyLinkBtn">🔗 Copy Link</button>
+            <button class="btn o s" id="printBrochureBtn">🖨️ Print Brochure</button>
+            <button class="btn o s" id="modalSaveBtn">${isSaved ? '♥ Saved' : '♡ Save'}</button>
+          </div>
+        </div>
+
+        <h2 style="margin-top:6px">${esc(p.title)}</h2>
+        <p class="meta">📍 ${esc(p.city)} · ${esc(p.type)} · ${esc(p.mode)}${p.area ? ' · ' + esc(p.area) : ''}${p.bhk ? ' · ' + esc(p.bhk) : ''} · <strong>${esc(p.status || 'Available')}</strong></p>
+        <p style="white-space:pre-wrap;line-height:1.6;font-family:system-ui,sans-serif;margin:14px 0">${esc(p.desc || 'Contact us for complete property details and site visit.')}</p>
+
+        ${calcSection}
+
+        <div style="background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px">
+          <div style="font:600 13px system-ui,sans-serif;margin-bottom:8px">Book a Site Visit or Ask Details</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+            <select id="visitSlot" style="padding:9px 10px;font-size:13px">
+              <option value="Flexible / Any Time">Visit Slot: Flexible</option>
+              <option value="Morning (10 AM - 1 PM)">Morning (10 AM - 1 PM)</option>
+              <option value="Evening (4 PM - 7 PM)">Evening (4 PM - 7 PM)</option>
+              <option value="This Weekend">This Weekend</option>
+            </select>
+            <a class="btn wa" id="waPropBtn" target="_blank" rel="noopener" href="#">WhatsApp pe poochho</a>
+            <a class="btn o" href="tel:+${wa()}">📞 Call Now</a>
+          </div>
+        </div>
+      `);
+
+      // Update WhatsApp URL dynamically based on visit slot
+      const updateWaHref = () => {
+        const slot = $('visitSlot').value;
+        const shareUrl = window.location.href;
+        const msg = `Hello Dream Line Realty, I am interested in:\n*${p.title}*\nLocation: ${p.city}\nPrice: ${fmt(p.price)}${p.mode === 'Rent' ? '/mo' : ''}\nPreferred Site Visit: ${slot}\nLink: ${shareUrl}`;
+        $('waPropBtn').href = link(msg);
+      };
+      updateWaHref();
+      $('visitSlot').onchange = updateWaHref;
+
+      // Copy Direct Property Link
+      $('copyLinkBtn').onclick = () => {
+        const shareUrl = window.location.href;
+        const ta = document.createElement('textarea');
+        ta.value = shareUrl;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast('Direct property link copied!');
+      };
+
+      // Gallery Thumbnails with Smooth Cross-Fade
+      document.querySelectorAll('.thumbs img').forEach((t, idx) => {
+        if (idx === 0) t.classList.add('active');
+        t.onclick = () => {
+          const big = $('big');
+          if (!big || big.src === t.dataset.s) return;
+          document.querySelectorAll('.thumbs img').forEach(el => el.classList.remove('active'));
+          t.classList.add('active');
+          big.classList.add('img-swap');
+          setTimeout(() => {
+            big.src = t.dataset.s;
+            big.classList.remove('img-swap');
+          }, 130);
+        };
+      });
+
+      // Calculator Logic for Buy Listings
+      if (isBuy) {
+        document.querySelectorAll('[data-ct]').forEach(btn => {
+          btn.onclick = () => {
+            document.querySelectorAll('[data-ct]').forEach(b => b.classList.remove('on'));
+            btn.classList.add('on');
+            const target = btn.dataset.ct;
+            $('pane-emi').style.display = target === 'emi' ? 'block' : 'none';
+            $('pane-stamp').style.display = target === 'stamp' ? 'block' : 'none';
+            $('pane-yield').style.display = target === 'yield' ? 'block' : 'none';
+          };
+        });
+
+        const calcEmi = () => {
+          const dp = Math.min(90, Math.max(0, +$('c-dp').value || 0));
+          const rAnnual = Math.max(0.1, +$('c-rt').value || 8.5);
+          const yrs = Math.max(1, +$('c-yr').value || 20);
+          const principal = p.price * (1 - dp / 100);
+          const r = rAnnual / 12 / 100;
+          const n = yrs * 12;
+          const emi = (principal * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+          const totalInt = emi * n - principal;
+          $('r-loan').textContent = fmt(principal);
+          $('r-emi').textContent = fmt(emi) + '/mo';
+          $('r-int').textContent = fmt(totalInt);
+        };
+
+        const calcStamp = () => {
+          const rate = +$('c-buyer').value || 0.06;
+          const sd = p.price * rate;
+          const reg = p.price >= 3000000 ? 30000 : p.price * 0.01;
+          $('r-sd').textContent = fmt(sd);
+          $('r-reg').textContent = fmt(reg);
+          $('r-tot').textContent = fmt(p.price + sd + reg);
+        };
+
+        const calcYield = () => {
+          const mrent = Math.max(0, +$('c-mrent').value || 0);
+          const arent = mrent * 12;
+          const yld = p.price > 0 ? ((arent / p.price) * 100).toFixed(2) : '0.00';
+          $('r-arent').textContent = fmt(arent) + '/yr';
+          $('r-yld').textContent = yld + '% p.a.';
+        };
+
+        ['c-dp', 'c-rt', 'c-yr'].forEach(id => $(id).oninput = calcEmi);
+        $('c-buyer').onchange = calcStamp;
+        $('c-mrent').oninput = calcYield;
+
+        calcEmi();
+        calcStamp();
+        calcYield();
+      }
+    }
+
+    // Print / Save PDF Brochure
+    function printBrochure(p, imgSrc) {
+      const win = window.open('', '_blank', 'width=820,height=900');
+      if (!win) {
+        showToast('Please allow pop-ups to print brochure');
+        return;
+      }
+      win.document.write(`<!DOCTYPE html><html><head><title>${esc(p.title)} - Dream Line Realty</title>
+        <style>
+          body{font-family:Georgia,serif;color:#14213d;margin:0;padding:32px;background:#fff}
+          .head{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #c8962e;padding-bottom:14px;margin-bottom:20px}
+          .brand{font-size:24px;font-weight:700}.brand b{color:#c8962e}
+          .hero-img{width:100%;max-height:340px;object-fit:cover;border-radius:10px;margin-bottom:18px}
+          .price{font-size:28px;font-weight:700;color:#c8962e;margin-bottom:6px}
+          .meta{font-family:system-ui,sans-serif;color:#5b6475;font-size:15px;margin-bottom:18px}
+          .desc{font-family:system-ui,sans-serif;line-height:1.65;font-size:15px;background:#f7f5f0;padding:16px;border-radius:8px;white-space:pre-wrap}
+          .foot{margin-top:28px;padding-top:14px;border-top:1px solid #e3dfd5;font-family:system-ui,sans-serif;font-size:14px;display:flex;justify-content:space-between}
+          @media print{.no-print{display:none}}
+        </style></head><body>
+        <div class="head">
+          <div class="brand">Dream Line <b>Realty</b></div>
+          <div style="font-family:system-ui,sans-serif;font-size:13px;color:#5b6475">${S.rera ? 'MahaRERA: ' + esc(S.rera) : 'Verified Property Sheet'}</div>
+        </div>
+        <img class="hero-img" src="${imgSrc}" alt="">
+        <div class="price">${fmt(p.price)}${p.mode === 'Rent' ? ' /mo' : ''} (${esc(p.mode)})</div>
+        <h1 style="margin:0 0 8px;font-size:26px">${esc(p.title)}</h1>
+        <div class="meta">📍 ${esc(p.city)} &nbsp;|&nbsp; Type: ${esc(p.type)}${p.area ? ' &nbsp;|&nbsp; Area: ' + esc(p.area) : ''}${p.bhk ? ' &nbsp;|&nbsp; Config: ' + esc(p.bhk) : ''}</div>
+        <div class="desc">${esc(p.desc || 'Contact Dream Line Realty for site visit and complete paperwork assistance.')}</div>
+        <div class="foot">
+          <div><strong>Dream Line Realty</strong><br>Flats, Plots, Shops, Villas & Rentals</div>
+          <div style="text-align:right"><strong>Call / WhatsApp:</strong> +${wa()}<br>Trusted Guidance from First Visit to Final Deal</div>
+        </div>
+        <div class="no-print" style="margin-top:24px;text-align:center">
+          <button onclick="window.print()" style="background:#c8962e;border:0;padding:12px 24px;font-weight:700;border-radius:8px;cursor:pointer">Print / Save as PDF</button>
+        </div>
+      </body></html>`);
+      win.document.close();
+    }
+
+    // Shortlist Drawer Modal
+    $('savedBtn').onclick = () => {
+      const items = P.filter(p => savedIds.includes(p.id));
+      const rows = items.map(p => `
+        <div class="row">
+          <div>
+            <strong>${esc(p.title)}</strong>
+            <div class="meta">📍 ${esc(p.city)} · <span style="color:var(--gold);font-weight:700">${fmt(p.price)}${p.mode === 'Rent' ? '/mo' : ''}</span></div>
+          </div>
+          <div style="display:flex;gap:6px">
+            <button class="btn o s" data-open="${esc(p.id)}">View</button>
+            <button class="btn r s" data-unsave="${esc(p.id)}">Remove</button>
+          </div>
+        </div>
+      `).join('');
+
+      const waText = items.length
+        ? 'Hello Dream Line Realty, I have shortlisted these properties:\n' +
+          items.map((p, i) => `${i + 1}. ${p.title} (${p.city}) - ${fmt(p.price)}${p.mode === 'Rent' ? '/mo' : ''}`).join('\n')
+        : '';
+
+      openModal(`
+        <h2>♥ Your Shortlisted Properties (${items.length})</h2>
+        <p class="sub" style="margin-bottom:14px">Compare your saved listings or send all of them together on WhatsApp.</p>
+        ${rows || '<div class="empty">No saved properties yet. Tap the ♡ icon on any property card to shortlist it.</div>'}
+        ${items.length ? `<div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn wa" target="_blank" rel="noopener" href="${link(waText)}">Send All ${items.length} on WhatsApp</a>
+          <button class="btn o" id="clearSaved">Clear Shortlist</button>
+        </div>` : ''}
+      `);
+
+      $('mb').querySelectorAll('[data-open]').forEach(b => {
+        b.onclick = () => detail(b.dataset.open);
+      });
+      $('mb').querySelectorAll('[data-unsave]').forEach(b => {
+        b.onclick = () => {
+          toggleSave(b.dataset.unsave);
+          $('savedBtn').click();
+        };
+      });
+      if ($('clearSaved')) {
+        $('clearSaved').onclick = () => {
+          savedIds = [];
+          saveShortlist();
+          render();
+          $('savedBtn').click();
+        };
+      }
+    };
+
+    // Owner "Post Your Property" Lead Form Modal
+    function openPostPropertyModal() {
+      openModal(`
+        <h2>Post Your Property</h2>
+        <p class="sub" style="margin-bottom:14px">Submit your property details directly to Dream Line Realty on WhatsApp.</p>
+        <div class="f">
+          <div class="f2">
+            <input id="op-name" placeholder="Owner Name *">
+            <input id="op-phone" type="tel" placeholder="Mobile Number *">
+          </div>
+          <div class="f2">
+            <select id="op-type">
+              <option>Flat</option>
+              <option>Plot</option>
+              <option>Shop</option>
+              <option>Villa</option>
+              <option>Commercial</option>
+            </select>
+            <select id="op-mode">
+              <option>Sell</option>
+              <option>Rent Out</option>
+            </select>
+          </div>
+          <div class="f2">
+            <input id="op-city" placeholder="Building / Area / City *">
+            <input id="op-price" placeholder="Expected Price / Rent (e.g. 1.25 Cr)">
+          </div>
+          <input id="op-size" placeholder="Configuration & Area (e.g. 2BHK, 680 sq ft carpet)">
+          <textarea id="op-notes" rows="3" placeholder="Additional details (floor, parking, OC status, furnishing)"></textarea>
+          <button class="btn wa" id="op-send">Submit Property on WhatsApp</button>
+          <span id="op-msg" style="font:13px system-ui,sans-serif;color:#c0392b"></span>
+        </div>
+      `);
+
+      $('op-send').onclick = () => {
+        const name = $('op-name').value.trim();
+        const phone = $('op-phone').value.trim();
+        const city = $('op-city').value.trim();
+        if (!name || !phone || !city) {
+          $('op-msg').textContent = 'Please fill Owner Name, Mobile Number, and Location.';
+          return;
+        }
+        const msg = `Hello Dream Line Realty, I want to list my property:\n` +
+          `Owner: ${name} (${phone})\n` +
+          `Action: ${$('op-mode').value} (${$('op-type').value})\n` +
+          `Location: ${city}\n` +
+          `Expected Price: ${$('op-price').value.trim() || 'Negotiable'}\n` +
+          `Size/Config: ${$('op-size').value.trim() || '-'}\n` +
+          `Notes: ${$('op-notes').value.trim() || '-'}`;
+        window.open(link(msg), '_blank');
+        closeModal();
+      };
+    }
+
+    $('postBtn').onclick = openPostPropertyModal;
+    $('postBtn2').onclick = openPostPropertyModal;
+
+    // Filter & Chip Events
+    ['ft', 'fm', 'fb', 'fsort'].forEach(i => $(i).onchange = render);
+    $('go').onclick = render;
+    $('fc').oninput = render;
+
+    $('qChips').onclick = e => {
+      const btn = e.target.closest('.chip');
+      if (!btn) return;
+      document.querySelectorAll('.chip').forEach(c => c.classList.remove('on'));
+      btn.classList.add('on');
+      activeChip = btn.dataset.chip;
+      render();
+    };
+
+    $('resetFilter').onclick = () => {
+      $('ft').value = '';
+      $('fm').value = '';
+      $('fb').value = '';
+      $('fc').value = '';
+      $('fsort').value = 'featured';
+      activeChip = 'all';
+      document.querySelectorAll('.chip').forEach(c => c.classList.toggle('on', c.dataset.chip === 'all'));
+      render();
+    };
+
+    $('logoHome').onclick = () => {
+      $('resetFilter').click();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    // Quick Contact WhatsApp Form
+    $('qs').onclick = () => {
+      const name = $('qn').value.trim() || 'a visitor';
+      const req = $('qr').value.trim() || 'property inquiry';
+      window.open(link('Hello Dream Line Realty, I am ' + name + '. Requirement: ' + req), '_blank');
+    };
+
+    // ---- Admin Panel with Optional PIN, Inline Toggles, Backup & Cloud Sync ----
+    $('adm').onclick = () => {
+      if (S.adminPin && !adminUnlocked) {
+        openModal(`
+          <h2>Admin Access</h2>
+          <p class="sub" style="margin-bottom:14px">Enter your 4-digit Admin PIN to manage listings.</p>
+          <div class="f" style="max-width:300px">
+            <input id="pinIn" type="password" inputmode="numeric" placeholder="Enter PIN">
+            <button class="btn" id="pinGo">Unlock Admin Panel</button>
+            <span id="pinErr" style="font:13px system-ui,sans-serif;color:#c0392b"></span>
+          </div>
+        `);
+        $('pinGo').onclick = () => {
+          if ($('pinIn').value === S.adminPin) {
+            adminUnlocked = true;
+            $('adm').click();
+          } else {
+            $('pinErr').textContent = 'Incorrect PIN.';
+          }
+        };
+        return;
+      }
+
+      const rows = P.map(p => `
+        <div class="row">
+          <div style="flex:1;min-width:200px">
+            <strong>${esc(p.title)}</strong>
+            <div class="meta">${esc(p.city)} · ${fmt(p.price)}${p.mode === 'Rent' ? '/mo' : ''}</div>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+            <button class="btn s ${p.featured ? '' : 'o'}" data-feat="${esc(p.id)}" title="Toggle Featured">${p.featured ? '★ Featured' : '☆ Feature'}</button>
+            <select data-stat="${esc(p.id)}" style="padding:6px 8px;font-size:12px">
+              <option ${p.status === 'Available' ? 'selected' : ''}>Available</option>
+              <option ${p.status === 'Booked' ? 'selected' : ''}>Booked</option>
+              <option ${p.status === 'Sold' ? 'selected' : ''}>Sold</option>
+            </select>
+            <button class="btn o s" data-e="${esc(p.id)}">Edit</button>
+            <button class="btn r s" data-d="${esc(p.id)}">Delete</button>
+          </div>
+        </div>
+      `).join('');
+
+      openModal(`
+        <h2>Admin Panel</h2>
+        <p class="sub" style="margin-bottom:14px">Manage properties, backup JSON data, or configure live Firebase Cloud Sync.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn" id="ad">+ Add Property</button>
+          <button class="btn o" id="st">Website Settings</button>
+          <button class="btn o" id="expJson">⬇ Export Backup</button>
+          <button class="btn o" id="impJson">⬆ Import Backup</button>
+          <input type="file" id="impFile" accept=".json,application/json" style="display:none">
+          <button class="btn o" id="rst" style="margin-left:auto;border-color:var(--line);color:var(--mut)">Reset Demo</button>
+        </div>
+        <div style="margin-top:16px">
+          ${rows || '<div class="empty">No properties yet. Add your first one.</div>'}
+        </div>
+      `);
+
+      $('ad').onclick = () => form();
+      $('st').onclick = settings;
+
+      // Export JSON Backup
+      $('expJson').onclick = () => {
+        const payload = JSON.stringify({ properties: P, settings: S }, null, 2);
+        const blob = new Blob([payload], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'dream-line-realty-backup-' + new Date().toISOString().slice(0, 10) + '.json';
+        a.click();
+        showToast('Backup JSON downloaded');
+      };
+
+      // Import JSON Backup
+      $('impJson').onclick = () => $('impFile').click();
+      $('impFile').onchange = e => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = ev => {
+          try {
+            const parsed = JSON.parse(ev.target.result);
+            if (Array.isArray(parsed.properties)) {
+              P = parsed.properties;
+              if (parsed.settings) S = { ...DEFAULT_SETTINGS, ...parsed.settings };
+              saveProps();
+              saveSettings();
+              render();
+              showToast('Backup restored successfully!');
+              $('adm').click();
+            } else {
+              showToast('Invalid backup file format.');
+            }
+          } catch (err) {
+            showToast('Could not read JSON file.');
+          }
+        };
+        reader.readAsText(file);
+      };
+
+      // Reset Demo Data
+      $('rst').onclick = () => {
+        if ($('rst').dataset.c) {
+          P = JSON.parse(JSON.stringify(INITIAL_PROPERTIES));
+          S = { ...DEFAULT_SETTINGS };
+          saveProps();
+          saveSettings();
+          render();
+          showToast('Demo data restored');
+          $('adm').click();
+        } else {
+          $('rst').dataset.c = '1';
+          $('rst').textContent = 'Confirm Reset?';
+        }
+      };
+
+      // Inline Featured Toggle
+      $('mb').querySelectorAll('[data-feat]').forEach(b => {
+        b.onclick = () => {
+          const item = P.find(x => x.id === b.dataset.feat);
+          if (item) {
+            item.featured = !item.featured;
+            saveProps();
+            render();
+            $('adm').click();
+          }
+        };
+      });
+
+      // Inline Status Toggle
+      $('mb').querySelectorAll('[data-stat]').forEach(sel => {
+        sel.onchange = () => {
+          const item = P.find(x => x.id === sel.dataset.stat);
+          if (item) {
+            item.status = sel.value;
+            saveProps();
+            render();
+            showToast('Status updated to ' + sel.value);
+          }
+        };
+      });
+
+      // Edit & Delete
+      $('mb').querySelectorAll('[data-e]').forEach(b => {
+        b.onclick = () => form(P.find(x => x.id === b.dataset.e));
+      });
+
+      $('mb').querySelectorAll('[data-d]').forEach(b => {
+        b.onclick = () => {
+          if (b.dataset.c) {
+            P = P.filter(x => x.id !== b.dataset.d);
+            saveProps();
+            render();
+            $('adm').click();
+          } else {
+            b.dataset.c = '1';
+            b.textContent = 'Confirm?';
+          }
+        };
+      });
+    };
+
+    // Add / Edit Property Form
+    function form(p = {}) {
+      let ph = [...(p.photos || [])];
+
+      openModal(`
+        <h2>${p.id ? 'Edit' : 'Add'} Property</h2>
+        <p class="sub" style="margin-bottom:14px">Fill property details and upload photos.</p>
+        <div class="f">
+          <input id="a1" placeholder="Title (e.g. 2BHK Flat in Andheri)" value="${esc(p.title)}">
+          <div class="f2">
+            <select id="a2">
+              ${['Flat', 'Plot', 'Shop', 'Villa', 'Commercial'].map(o => `<option ${p.type === o ? 'selected' : ''}>${o}</option>`).join('')}
+            </select>
+            <select id="a3">
+              ${['Buy', 'Rent'].map(o => `<option ${p.mode === o ? 'selected' : ''}>${o}</option>`).join('')}
+            </select>
+          </div>
+          <div class="f2">
+            <input id="a4" placeholder="City / Area" value="${esc(p.city)}">
+            <input id="a5" type="number" placeholder="Price in ₹ (number)" value="${esc(p.price || '')}">
+          </div>
+          <div class="f2">
+            <input id="a6" placeholder="Size (e.g. 850 sq ft carpet)" value="${esc(p.area)}">
+            <input id="a7" placeholder="BHK / Config (e.g. 2BHK)" value="${esc(p.bhk)}">
+          </div>
+          <textarea id="a8" rows="4" placeholder="Description, facilities, OC status, nearby places">${esc(p.desc)}</textarea>
+          <div class="f2" style="align-items:center">
+            <select id="a9">
+              <option ${p.status === 'Available' ? 'selected' : ''}>Available</option>
+              <option ${p.status === 'Booked' ? 'selected' : ''}>Booked</option>
+              <option ${p.status === 'Sold' ? 'selected' : ''}>Sold</option>
+            </select>
+            <label style="font:14px system-ui,sans-serif;display:flex;align-items:center;gap:8px;cursor:pointer">
+              <input type="checkbox" id="a10" ${p.featured ? 'checked' : ''}> Featured on top
+            </label>
+          </div>
+          <div>
+            <label style="display:block;font:13px system-ui,sans-serif;color:var(--mut);margin-bottom:4px">Upload Property Photos (tap thumbnail to remove)</label>
+            <input type="file" id="a11" accept="image/*" multiple style="width:100%">
+          </div>
+          <div id="pv" class="thumbs"></div>
+          <div style="display:flex;gap:8px;margin-top:4px">
+            <button class="btn" id="sv">Save Property</button>
+            <button class="btn o" id="bk">Back</button>
+          </div>
+          <span id="msg" style="font:13px system-ui,sans-serif;color:#c0392b"></span>
+        </div>
+      `);
+
+      $('bk').onclick = () => $('adm').click();
+
+      const pv = () => {
+        $('pv').innerHTML = ph.map((src, k) => `<img src="${src}" data-k="${k}" title="Tap to remove" alt="">`).join('');
+        $('pv').querySelectorAll('img').forEach(t => {
+          t.onclick = () => {
+            ph.splice(+t.dataset.k, 1);
+            pv();
+          };
+        });
+      };
+      pv();
+
+      $('a11').onchange = async e => {
+        const files = Array.from(e.target.files || []);
+        if (!files.length) return;
+        $('msg').style.color = 'var(--mut)';
+        $('msg').textContent = 'Compressing photos...';
+
+        try {
+          for (const file of files) {
+            const dataUrl = await compressImage(file, 900, 0.76);
+            ph.push(dataUrl);
+          }
+          $('msg').textContent = '';
+          pv();
+        } catch (err) {
+          $('msg').style.color = '#c0392b';
+          $('msg').textContent = 'Could not load image: ' + (err.message || 'Unknown error');
+        }
+      };
+
+      $('sv').onclick = () => {
+        const title = $('a1').value.trim();
+        if (!title) {
+          $('msg').style.color = '#c0392b';
+          $('msg').textContent = 'Title is required.';
+          return;
+        }
+
+        const id = p.id || 'p' + Date.now();
+        const data = {
+          id,
+          title,
+          type: $('a2').value,
+          mode: $('a3').value,
+          city: $('a4').value.trim() || 'Mumbai',
+          price: +$('a5').value || 0,
+          area: $('a6').value.trim(),
+          bhk: $('a7').value.trim(),
+          desc: $('a8').value,
+          status: $('a9').value,
+          featured: $('a10').checked,
+          photos: ph,
+          ts: p.ts || Date.now()
+        };
+
+        const idx = P.findIndex(x => x.id === id);
+        if (idx > -1) {
+          P[idx] = data;
+        } else {
+          P.unshift(data);
+        }
+
+        saveProps();
+        render();
+        showToast('Property saved!');
+        $('adm').click();
+      };
+    }
+
+    function compressImage(file, maxWidth, quality) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onerror = () => reject(new Error('File read failed'));
+        reader.onload = ev => {
+          const img = new Image();
+          img.onerror = () => reject(new Error('Invalid image'));
+          img.onload = () => {
+            let w = img.width;
+            let h = img.height;
+            if (w > maxWidth) {
+              h = Math.round((h * maxWidth) / w);
+              w = maxWidth;
+            }
+            const canvas = document.createElement('canvas');
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, w, h);
+            resolve(canvas.toDataURL('image/jpeg', quality));
+          };
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // Website Settings + Security PIN + Optional Firebase Cloud Sync
+    function settings() {
+      openModal(`
+        <h2>Website Settings & Cloud Sync</h2>
+        <p class="sub" style="margin-bottom:14px">Configure contact details, RERA, Admin PIN, and optional live Firebase sync.</p>
+        <div class="f">
+          <div class="f2">
+            <input id="s1" placeholder="WhatsApp number (10 digits)" value="${esc(S.whatsapp || '8652810734')}">
+            <input id="s6" placeholder="MahaRERA number (if any)" value="${esc(S.rera)}">
+          </div>
+          <div class="f2">
+            <input id="s2" placeholder="Instagram link (https://...)" value="${esc(S.instagram)}">
+            <input id="s3" placeholder="Facebook link (https://...)" value="${esc(S.facebook)}">
+          </div>
+          <div class="f2">
+            <input id="s4" placeholder="YouTube link (https://...)" value="${esc(S.youtube)}">
+            <input id="s5" placeholder="Google Maps link (https://...)" value="${esc(S.maps)}">
+          </div>
+          <input id="s8" type="password" inputmode="numeric" placeholder="Optional Admin PIN (leave blank for no PIN)" value="${esc(S.adminPin)}">
+          <textarea id="s7" rows="3" placeholder="About Dream Line Realty">${esc(S.about)}</textarea>
+          <div>
+            <label style="display:block;font:600 12px system-ui,sans-serif;color:var(--mut);margin-bottom:4px">
+              Optional Firebase Realtime DB Config JSON (to sync listings across all visitors' phones)
+            </label>
+            <textarea id="s9" rows="3" placeholder='{"databaseURL": "https://your-project-default-rtdb.firebaseio.com"}'>${esc(S.firebaseConfig)}</textarea>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:4px">
+            <button class="btn" id="ss">Save Settings</button>
+            <button class="btn o" id="sbk">Back</button>
+          </div>
+        </div>
+      `);
+
+      $('sbk').onclick = () => $('adm').click();
+
+      $('ss').onclick = () => {
+        S = {
+          whatsapp: $('s1').value.trim() || '8652810734',
+          instagram: $('s2').value.trim(),
+          facebook: $('s3').value.trim(),
+          youtube: $('s4').value.trim(),
+          maps: $('s5').value.trim(),
+          rera: $('s6').value.trim(),
+          about: $('s7').value.trim() || DEFAULT_SETTINGS.about,
+          adminPin: $('s8').value.trim(),
+          firebaseConfig: $('s9').value.trim()
+        };
+        saveSettings();
+        initCloudSync();
+        render();
+        showToast('Settings saved!');
+        $('adm').click();
+      };
+    }
+
+    // Initialize Application & Check Direct Property Deep-Link (?property=ID)
+    loadState();
+    initCloudSync();
+    render();
+
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const propId = params.get('property');
+      if (propId && P.some(x => x.id === propId)) {
+        detail(propId);
+      }
+    } catch (e) {}
+  </script>
+</body>
+</html>
